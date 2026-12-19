@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Match Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Match Analyzer</h1>
+    <p class="subtitle">Compare your resume against a job description to see your keyword match score. Runs locally in your browser.</p>
+
+    <div class="grid">
+      <div>
+        <label for="resumeInput">Your Resume</label>
+        <textarea id="resumeInput" rows="10" placeholder="Paste your resume text here..."></textarea>
+      </div>
+      <div>
+        <label for="jobInput">Job Description</label>
+        <textarea id="jobInput" rows="10" placeholder="Paste the job description here..."></textarea>
+      </div>
+    </div>
+
+    <button id="analyzeBtn">Analyze Match</button>
+
+    <div id="results" class="results hidden">
+      <div class="score-box">
+        <span id="scoreValue">0%</span>
+        <p id="scoreLabel">Match Score</p>
+      </div>
+
+      <div class="keywords-grid">
+        <div>
+          <h3>Matched Keywords</h3>
+          <div id="matchedList" class="tags matched"></div>
+        </div>
+        <div>
+          <h3>Missing Keywords</h3>
+          <div id="missingList" class="tags missing"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
